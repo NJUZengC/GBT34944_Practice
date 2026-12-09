@@ -198,6 +198,8 @@ select.sel{min-height:38px;padding:0 10px;border:1px solid var(--border-strong);
   .score-ring{margin:0 auto}
 }
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+
+
 <!-- SITE-NAV-CSS:START -->
 /* Unified site navigation */
 .site-nav{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid rgba(11,70,75,.12)}
@@ -205,13 +207,14 @@ select.sel{min-height:38px;padding:0 10px;border:1px solid var(--border-strong);
 .site-brand{display:flex;align-items:center;gap:10px;text-decoration:none!important;color:#123c40!important;font-weight:800;white-space:nowrap;letter-spacing:-.02em;font-size:15px}
 .site-brand-mark{width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:#0f6f77;color:#fff!important;font-family:ui-monospace,monospace;font-size:13px;box-shadow:0 5px 14px rgba(15,111,119,.2)}
 .site-brand small{display:block;font-size:9px;line-height:1.1;color:#779093;letter-spacing:.12em;font-weight:700;margin-top:2px}
-.site-links{display:flex;align-items:center;gap:4px;margin-left:auto}
-.site-links a{display:flex;align-items:center;gap:7px;min-height:38px;padding:0 13px;border-radius:9px;text-decoration:none!important;color:#52676a!important;font-size:13px;font-weight:650;white-space:nowrap;transition:background .16s,color .16s}
+.site-links{display:flex;align-items:center;gap:3px;margin-left:auto;flex-wrap:nowrap}
+.site-links a{display:flex;align-items:center;gap:6px;min-height:38px;padding:0 11px;border-radius:9px;text-decoration:none!important;color:#52676a!important;font-size:12.5px;font-weight:650;white-space:nowrap;transition:background .16s,color .16s}
 .site-links a:hover{background:#edf6f6;color:#0a545b!important}
 .site-links a[aria-current="page"]{background:#0f6f77;color:#fff!important}
 .site-links a[aria-current="page"] .nav-icon{color:rgba(255,255,255,.85)}
-.site-links .nav-icon{font-size:14px;line-height:1}
-@media(max-width:760px){.site-nav-inner{padding:10px 16px 0;gap:8px;flex-wrap:wrap;min-height:0}.site-brand{font-size:14px}.site-links{width:100%;margin:0;overflow-x:auto;padding-bottom:9px;scrollbar-width:none}.site-links::-webkit-scrollbar{display:none}.site-links a{padding:0 11px;font-size:12px;min-height:35px}.site-links .nav-icon{display:none}}
+.site-links .nav-icon{font-size:13px;line-height:1}
+.site-links .nav-split{width:1px;height:18px;background:rgba(11,70,75,.18);margin:0 5px;flex:0 0 auto}
+@media(max-width:1100px){.site-nav-inner{padding:10px 16px 0;gap:8px;flex-wrap:wrap;min-height:0}.site-brand{font-size:14px}.site-links{width:100%;margin:0;overflow-x:auto;padding-bottom:9px;scrollbar-width:none;flex-wrap:nowrap}.site-links::-webkit-scrollbar{display:none}.site-links a{padding:0 11px;font-size:12px;min-height:35px}.site-links .nav-icon{display:none}}
 <!-- SITE-NAV-CSS:END -->
 </style>
 </head>
@@ -219,14 +222,16 @@ select.sel{min-height:38px;padding:0 10px;border:1px solid var(--border-strong);
 <!-- SITE-NAV:START -->
 <nav class="site-nav" aria-label="全站导航">
   <div class="site-nav-inner">
-    <a class="site-brand" href="index.html" aria-label="GB/T 34944 学习站首页">
+    <a class="site-brand" href="index.html" aria-label="GB/T 代码安全学习站首页">
       <span class="site-brand-mark" aria-hidden="true">&lt;/&gt;</span>
-      <span>GB/T 34944 学习站<small>CODE SECURITY LEARNING</small></span>
+      <span>GB/T 代码安全学习站<small>CODE SECURITY LEARNING</small></span>
     </a>
-    <div class="site-links"><a href="index.html"><span class="nav-icon" aria-hidden="true">⌂</span>首页</a><a href="standard.html"><span class="nav-icon" aria-hidden="true">§</span>标准精读</a><a href="quiz.html" aria-current="page"><span class="nav-icon" aria-hidden="true">✓</span>判类题库</a></div>
+    <div class="site-links"><a href="index.html"><span class="nav-icon" aria-hidden="true">⌂</span>首页</a><a href="standard.html"><span class="nav-icon" aria-hidden="true">§</span>34944 精读</a><a href="quiz.html" aria-current="page"><span class="nav-icon" aria-hidden="true">✓</span>34944 题库</a><span class="nav-split" aria-hidden="true"></span><a href="gbt34943.html"><span class="nav-icon" aria-hidden="true">§</span>34943 精读</a><a href="gbt34943-quiz.html"><span class="nav-icon" aria-hidden="true">✓</span>34943 题库</a><span class="nav-split" aria-hidden="true"></span><a href="gbt39412.html"><span class="nav-icon" aria-hidden="true">§</span>39412 精读</a><a href="gbt39412-quiz.html"><span class="nav-icon" aria-hidden="true">✓</span>39412 题库</a></div>
   </div>
 </nav>
 <!-- SITE-NAV:END -->
+
+
 <div class="loading" id="boot"><div class="loading-inner">正在解压题库（<b>4538</b> 道用例）…<div class="loading-bar"><span></span></div></div></div>
 <div class="wrap">
 <header class="hero">
